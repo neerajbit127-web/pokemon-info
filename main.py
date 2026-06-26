@@ -14,7 +14,7 @@ def get_pokemon_info(name):
         print(f"failed to retrieve data of {name}")
 
 
-pokemon_name = "Bulbasaur"
+pokemon_name = "POKEMON_NAME"
 
 pokemon_info = get_pokemon_info(pokemon_name)
 
